@@ -1,7 +1,5 @@
 Welcome to the Mail-Sensor wiki! 
 
-Hi Jordan, This is my code that I worked on, I believe it is correct? Can you please check over it?
-
 This is the code for the clip on Mail Sensor
 
 #define echoPin D7 // Echo Pin
